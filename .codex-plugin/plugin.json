@@ -1,0 +1,33 @@
+{
+  "name": "markdown-picgo-uploader-codex-plugin",
+  "version": "0.1.0",
+  "description": "Codex plugin for uploading local Markdown images through PicGo Desktop and replacing them with remote URLs.",
+  "author": {
+    "name": "Community"
+  },
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "picgo",
+    "image-upload"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Markdown PicGo Uploader",
+    "shortDescription": "Replace local Markdown images with PicGo-hosted URLs.",
+    "longDescription": "Scans Markdown files for local image references, uploads them with the local PicGo Desktop configuration through PicGo CLI, and rewrites the references to remote Markdown-friendly URLs.",
+    "developerName": "Community",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Automation"
+    ],
+    "defaultPrompt": [
+      "Upload the local images in this Markdown file with PicGo and replace them with remote URLs.",
+      "Dry-run Markdown image upload replacement for this folder.",
+      "Convert Obsidian local image embeds in this note to PicGo-hosted Markdown image links."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
